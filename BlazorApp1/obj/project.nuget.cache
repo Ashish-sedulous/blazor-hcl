@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MFy6pTeUpQ4=",
+  "success": true,
+  "projectFilePath": "/Users/ashish/Desktop/blazor hcl/BlazorApp1/BlazorApp1.csproj",
+  "expectedPackageFiles": [
+    "/Users/ashish/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.13/microsoft.aspnetcore.app.internal.assets.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
